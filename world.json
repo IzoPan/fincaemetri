@@ -1,0 +1,14 @@
+{
+  "title": "Finca Emetri",
+  "id": "finca-emetri",
+  "system": "dnd5e",
+  "joinTheme": "default",
+  "coreVersion": "12.343",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "systemVersion": "4.3.9",
+  "lastPlayed": "Tue Nov 25 2025 18:23:26 GMT+0000 (Coordinated Universal Time)",
+  "playtime": 34169
+}
