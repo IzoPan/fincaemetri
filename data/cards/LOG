@@ -1,5 +1,8 @@
-2025/11/25-08:53:23.554873 727b81600640 Delete type=3 #1
-2025/11/25-18:23:26.379557 727b7b600640 Level-0 table #5: started
-2025/11/25-18:23:26.379950 727b7b600640 Level-0 table #5: 0 bytes OK
-2025/11/25-18:23:26.381738 727b7b600640 Delete type=0 #3
-2025/11/25-18:23:26.390570 727b7b600640 Manual compaction at level-0 from 'undefined' @ 72057594037927935 : 1 .. 'undefined' @ 0 : 0; will stop at (end)
+2026/04/28-10:29:48.857475 7bf2dafbf640 Recovering log #212
+2026/04/28-10:29:48.864428 7bf2dafbf640 Delete type=0 #212
+2026/04/28-10:29:48.864453 7bf2dafbf640 Delete type=3 #210
+2026/06/05-22:27:10.917893 7bf03a9ff640 Level-0 table #217: started
+2026/06/05-22:27:10.918259 7bf03a9ff640 Level-0 table #217: 0 bytes OK
+2026/06/05-22:27:10.921547 7bf03a9ff640 Delete type=0 #215
+2026/06/05-22:27:10.960407 7bf03a9ff640 Manual compaction at level-0 from '!cards!7zc2WFBTyEjenypv' @ 72057594037927935 : 1 .. '!cards.cards!rV24ozTGu1YtpCoY.zFdU9U13vtvriCru' @ 0 : 0; will stop at (end)
+2026/06/05-22:27:10.976065 7bf03a9ff640 Manual compaction at level-1 from '!cards!7zc2WFBTyEjenypv' @ 72057594037927935 : 1 .. '!cards.cards!rV24ozTGu1YtpCoY.zFdU9U13vtvriCru' @ 0 : 0; will stop at (end)

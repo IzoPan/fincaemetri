@@ -1,5 +1,8 @@
-2025/11/25-08:53:23.685786 727b81600640 Delete type=3 #1
-2025/11/25-18:23:26.413207 727b7b600640 Level-0 table #5: started
-2025/11/25-18:23:26.413596 727b7b600640 Level-0 table #5: 0 bytes OK
-2025/11/25-18:23:26.415325 727b7b600640 Delete type=0 #3
-2025/11/25-18:23:26.415390 727b7b600640 Manual compaction at level-0 from 'undefined' @ 72057594037927935 : 1 .. 'undefined' @ 0 : 0; will stop at (end)
+2026/04/28-10:29:49.061702 7bf2da7be640 Recovering log #210
+2026/04/28-10:29:49.067710 7bf2da7be640 Delete type=3 #208
+2026/04/28-10:29:49.067743 7bf2da7be640 Delete type=0 #210
+2026/06/05-22:27:11.108283 7bf03a9ff640 Level-0 table #215: started
+2026/06/05-22:27:11.108728 7bf03a9ff640 Level-0 table #215: 0 bytes OK
+2026/06/05-22:27:11.111707 7bf03a9ff640 Delete type=0 #213
+2026/06/05-22:27:11.142820 7bf03a9ff640 Manual compaction at level-0 from '!playlists!DvJCO5b4fAOOMhZa' @ 72057594037927935 : 1 .. '!playlists.sounds!jRmygC2L6JrAqDtW.GVH5MlAbebKIOeDq' @ 0 : 0; will stop at (end)
+2026/06/05-22:27:11.294377 7bf03a9ff640 Manual compaction at level-1 from '!playlists!DvJCO5b4fAOOMhZa' @ 72057594037927935 : 1 .. '!playlists.sounds!jRmygC2L6JrAqDtW.GVH5MlAbebKIOeDq' @ 0 : 0; will stop at (end)

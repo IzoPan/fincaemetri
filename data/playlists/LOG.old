@@ -1,0 +1,8 @@
+2026/04/16-17:37:00.491227 7bf2dafbf640 Recovering log #206
+2026/04/16-17:37:00.496377 7bf2dafbf640 Delete type=0 #206
+2026/04/16-17:37:00.496401 7bf2dafbf640 Delete type=3 #204
+2026/04/19-18:27:37.325162 7bf03a9ff640 Level-0 table #211: started
+2026/04/19-18:27:37.325622 7bf03a9ff640 Level-0 table #211: 0 bytes OK
+2026/04/19-18:27:37.330697 7bf03a9ff640 Delete type=0 #209
+2026/04/19-18:27:37.337042 7bf03a9ff640 Manual compaction at level-0 from '!playlists!DvJCO5b4fAOOMhZa' @ 72057594037927935 : 1 .. '!playlists.sounds!jRmygC2L6JrAqDtW.GVH5MlAbebKIOeDq' @ 0 : 0; will stop at (end)
+2026/04/19-18:27:37.353756 7bf03a9ff640 Manual compaction at level-1 from '!playlists!DvJCO5b4fAOOMhZa' @ 72057594037927935 : 1 .. '!playlists.sounds!jRmygC2L6JrAqDtW.GVH5MlAbebKIOeDq' @ 0 : 0; will stop at (end)

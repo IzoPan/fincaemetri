@@ -1,0 +1,5 @@
+2026/01/11-12:00:23.980484 7375c8dff640 Delete type=3 #1
+2026/02/04-18:57:59.520765 7373033ff640 Level-0 table #5: started
+2026/02/04-18:57:59.524694 7373033ff640 Level-0 table #5: 607 bytes OK
+2026/02/04-18:57:59.526905 7373033ff640 Delete type=0 #3
+2026/02/04-18:57:59.544517 7373033ff640 Manual compaction at level-0 from '!journal!MassEditMetaData' @ 72057594037927935 : 1 .. '!journal!MassEditMetaData' @ 0 : 0; will stop at (end)

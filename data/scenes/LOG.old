@@ -1,0 +1,24 @@
+2026/04/16-17:37:00.543384 7bf2dafbf640 Recovering log #352
+2026/04/16-17:37:00.548286 7bf2dafbf640 Delete type=3 #350
+2026/04/16-17:37:00.548325 7bf2dafbf640 Delete type=0 #352
+2026/04/16-19:35:59.979284 7bf03a9ff640 Level-0 table #358: started
+2026/04/16-19:36:00.076269 7bf03a9ff640 Level-0 table #358: 1480667 bytes OK
+2026/04/16-19:36:00.079039 7bf03a9ff640 Delete type=0 #356
+2026/04/16-19:59:38.167685 7bf03a9ff640 Compacting 1@1 + 1@2 files
+2026/04/16-19:59:38.262190 7bf03a9ff640 Generated table #359@1: 3069 keys, 1163814 bytes
+2026/04/16-19:59:38.262210 7bf03a9ff640 Compacted 1@1 + 1@2 files => 1163814 bytes
+2026/04/16-19:59:38.263554 7bf03a9ff640 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/16-19:59:38.263696 7bf03a9ff640 Delete type=2 #358
+2026/04/16-19:59:38.264258 7bf03a9ff640 Delete type=2 #354
+2026/04/19-18:27:37.527470 7bf03a9ff640 Level-0 table #361: started
+2026/04/19-18:27:37.533610 7bf03a9ff640 Level-0 table #361: 152183 bytes OK
+2026/04/19-18:27:37.542299 7bf03a9ff640 Delete type=0 #357
+2026/04/19-18:27:37.542461 7bf03a9ff640 Manual compaction at level-0 from '!scenes!06apGIXxU8ryy1hL' @ 72057594037927935 : 1 .. '!scenes.walls!yycMPsTxuNgGb1Wl.zJtdGwEq2Nw6HdtC' @ 0 : 0; will stop at (end)
+2026/04/19-18:27:37.542492 7bf03a9ff640 Manual compaction at level-1 from '!scenes!06apGIXxU8ryy1hL' @ 72057594037927935 : 1 .. '!scenes.walls!yycMPsTxuNgGb1Wl.zJtdGwEq2Nw6HdtC' @ 0 : 0; will stop at '!scenes.tokens.delta.items!WF1ydfDVMAS706XW.69Vzfn21ie3igh6a.13HjkL00NlEfX4qO.8mNiEMmmKOPZQvW3' @ 87334 : 1
+2026/04/19-18:27:37.542497 7bf03a9ff640 Compacting 1@1 + 1@2 files
+2026/04/19-18:27:37.572822 7bf03a9ff640 Generated table #362@1: 3081 keys, 1170815 bytes
+2026/04/19-18:27:37.572835 7bf03a9ff640 Compacted 1@1 + 1@2 files => 1170815 bytes
+2026/04/19-18:27:37.573962 7bf03a9ff640 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/19-18:27:37.574025 7bf03a9ff640 Delete type=2 #359
+2026/04/19-18:27:37.574205 7bf03a9ff640 Delete type=2 #361
+2026/04/19-18:27:37.574302 7bf03a9ff640 Manual compaction at level-1 from '!scenes.tokens.delta.items!WF1ydfDVMAS706XW.69Vzfn21ie3igh6a.13HjkL00NlEfX4qO.8mNiEMmmKOPZQvW3' @ 87334 : 1 .. '!scenes.walls!yycMPsTxuNgGb1Wl.zJtdGwEq2Nw6HdtC' @ 0 : 0; will stop at (end)
